@@ -1,6 +1,6 @@
 # Mi Portafolio ✨
 
-¡Bienvenido/a a mi portafolio personal! Este repositorio contiene el código fuente de mi porfolio, donde muestro mis proyectosy habilidades. Estoy estudiando la Tecnicatura Universitaria en programación en la UTN y trabajando en mejorar constantemente mis conocimientos en desarrollo web y análisis de datos.
+¡Bienvenido/a a mi portafolio personal! Este repositorio contiene el código fuente de mi portfolio, donde muestro mis proyectos y habilidades. Estoy estudiando la Tecnicatura Universitaria en programación en la UTN y trabajando en mejorar constantemente mis conocimientos en desarrollo web y análisis de datos.
 
 ## Sobre mí
 
